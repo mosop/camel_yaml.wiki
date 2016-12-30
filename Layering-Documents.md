@@ -28,20 +28,3 @@ EOS
 
 layer[":)"].s => # hello
 ```
-
-## Default Scope
-
-```crystal
-yaml = Yaml.parse(<<-EOS
-development:
-  db:
-    adapter: sqlite
-production:
-  db:
-    adapter: postgresql
-EOS
-)
-
-layer = yaml.new_layer("production")
-layer["db"]["adapter"].s # => postgresql
-```
