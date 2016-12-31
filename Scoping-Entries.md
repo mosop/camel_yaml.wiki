@@ -9,6 +9,6 @@ production:
 EOS
 )
 
-scope = yaml.new_scope("production")
+scope = yaml.scoped("production")
 scope["db"]["adapter"].s # => postgresql
 ```
